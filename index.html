@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mehejbeen ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start-overlay">
+    <button id="start-trigger" class="btn-heart">Click here 💖</button>
+    <h1 id="timer" style="display: none;">3</h1>
+</div>
+
+<div id="main-content" style="display: none;">
+    <div class="cake-container">
+        <h1 class="stylish-name">Mehejbeen</h1>
+        
+        <div class="cake">
+            <div class="plate"></div>
+            <div class="layer layer-bottom"></div>
+            <div class="layer layer-middle"></div>
+            <div class="layer layer-top"></div>
+            <div class="icing"></div>
+            <div class="candle" id="candle">
+                <div class="flame" id="flame"></div>
+            </div>
+        </div>
+        <p class="instruction" id="blow-text">Click to blow 🌬️</p>
+    </div>
+
+    <button id="continue-btn" style="display: none;" class="btn">Continue ✨</button>
+
+    <div id="wish-container" style="display: none;">
+        <div class="wish-card">
+            <h2 class="wish-title">Happy Birthday, My Love!</h2>
+            <p class="wish-text">
+                Mehejbeen, tum mere liye sirf ek naam nahi, meri har khushi ki wajah ho. 
+                Khuda se bas yahi dua hai ki tumhari muskurahat kabhi kam na ho. 
+                Tumhare saath bitaya har lamha mere liye kisi tohfe se kam nahi hai. 
+                Hamesha aise hi meri zindagi ka hissa bane rehna. I love you! ❤️
+            </p>
+            <div class="footer-credit">
+                Created by <a href="https://www.instagram.com/jaantmlg" target="_blank">jaantmlg</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<audio id="bday-music" loop><source src="happy_birthday.mp3" type="audio/mpeg"></audio>
+<canvas id="confetti-canvas"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

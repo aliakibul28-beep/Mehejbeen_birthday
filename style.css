@@ -1,0 +1,43 @@
+* { padding: 0; margin: 0; box-sizing: border-box; }
+body { 
+    background: #fff0f3; font-family: 'Quicksand', sans-serif; 
+    overflow: hidden; display: flex; justify-content: center; align-items: center; min-height: 100vh;
+}
+
+#start-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: #ff4d6d; display: flex; justify-content: center; align-items: center;
+    z-index: 1000; color: white;
+}
+
+.btn-heart {
+    padding: 20px 40px; font-size: 1.5rem; border: none; border-radius: 50px;
+    background: white; color: #ff4d6d; font-weight: bold; cursor: pointer;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2); animation: pulse 1.5s infinite;
+}
+@keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+
+#timer { font-size: 8rem; font-weight: bold; }
+
+.stylish-name { 
+    font-family: 'Great Vibes', cursive; font-size: 4.5rem; color: #ff4d6d; 
+    margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.cake { position: relative; width: 250px; height: 180px; margin: 0 auto; cursor: pointer; }
+.layer { position: absolute; width: 100%; border-radius: 10px; background: #f08080; border: 2px solid #e57373; }
+.layer-bottom { height: 60px; bottom: 0; }
+.layer-middle { height: 50px; bottom: 60px; width: 80%; left: 10%; }
+.layer-top { height: 40px; bottom: 110px; width: 60%; left: 20%; }
+
+.candle { position: absolute; bottom: 150px; left: 50%; transform: translateX(-50%); width: 12px; height: 45px; background: linear-gradient(#fff, #ffd1dc); border-radius: 3px; }
+.flame { 
+    position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+    width: 16px; height: 22px; background: #ffca28; border-radius: 50% 50% 20% 20%;
+    box-shadow: 0 0 15px #ffca28; animation: flicker 0.1s infinite alternate;
+}
+@keyframes flicker { from { opacity: 0.8; transform: translateX(-50%) scale(1); } to { opacity: 1; transform: translateX(-50%) scale(1.1); } }
+
+.instruction { margin-top: 25px; color: #ff4d6d; font-weight: bold; font-size: 1.2rem; }
+.wish-card { background: white; padding: 30px; border-radius: 25px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); max-width: 380px; text-align: center; }
+.btn { background: #ff4d6d; color: white; padding: 12px 35px; border: none; border-radius: 50px; font-weight: bold; cursor: pointer; margin-top: 20px; }
